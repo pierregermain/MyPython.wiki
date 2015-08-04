@@ -3,6 +3,8 @@ Welcome to the MyPython wiki!
 Resumen del libro *Black Hat Python*
 
 # Instalación
+
+## Python
 `python --version` - debe darnos la 2.7
 
 ```
@@ -13,5 +15,7 @@ python
 >>> import github3
 >>> exit()
 ```
+
+## WingIDE
 
 
