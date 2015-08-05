@@ -24,7 +24,7 @@ apt-get -f install
 ```
 
 #### Otros IDE's
- - [Interactive Editor for Python (IEP)](http://www.iep-project.org/downloads.html)
+ - https://github.com/spyder-ide/spyder
 
 ### Ejemplo
 
