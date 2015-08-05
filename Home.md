@@ -23,6 +23,9 @@ dpkg -i wingide5_5.0.9-1_i386.deb
 apt-get -f install
 ```
 
+Otros IDE's
+ - [Interactive Editor for Python (IEP)](http://www.iep-project.org/downloads.html)
+
 ### Ejemplo
 
 ```
