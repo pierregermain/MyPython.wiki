@@ -26,6 +26,7 @@ apt-get -f install
 #### Otros IDE's
  - https://github.com/spyder-ide/spyder
  - [Aptana](http://advanced-python.readthedocs.org/en/latest/setup/aptana.html)
+    - Para hacerlo funcionar en OSX hay que añadir las *fuentes de Lib* a *lib*
 
 ### Ejemplo
 
