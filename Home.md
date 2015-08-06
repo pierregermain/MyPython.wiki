@@ -25,6 +25,7 @@ apt-get -f install
 
 #### Otros IDE's
  - https://github.com/spyder-ide/spyder
+ - [Aptana](http://advanced-python.readthedocs.org/en/latest/setup/aptana.html)
 
 ### Ejemplo
 
